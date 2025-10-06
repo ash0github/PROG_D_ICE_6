@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "983522495871",
+    "project_id": "tictactoe-12353",
+    "storage_bucket": "tictactoe-12353.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:983522495871:android:7bbb05faae4837d6135e4a",
+        "android_client_info": {
+          "package_name": "com.example.xando"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJqFW-uJW7WdPuxwjnFwp12auR0f5jkaw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

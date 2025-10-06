@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout android:orientation="vertical" android:padding="20dp"
+        android:layout_width="match_parent" android:layout_height="wrap_content">
+
+        <TextView android:id="@+id/tvOnlineStatus" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Not connected" android:textSize="16sp"/>
+
+        <EditText android:id="@+id/etRoomId" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Room ID (join)"/>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <Button android:id="@+id/btnCreateRoom" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Create Room"/>
+            <Button android:id="@+id/btnJoinRoom" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Join"/>
+        </LinearLayout>
+
+        <TextView android:id="@+id/tvRoomInfo" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:layout_marginTop="12dp"/>
+
+        <GridLayout
+            android:id="@+id/gridOnline"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:rowCount="3"
+            android:columnCount="3"
+            android:layout_marginTop="20dp">
+            <Button android:id="@+id/obtn0" android:layout_width="100dp" android:layout_height="100dp"/>
+            <Button android:id="@+id/obtn1" android:layout_width="100dp" android:layout_height="100dp"/>
+            <Button android:id="@+id/obtn2" android:layout_width="100dp" android:layout_height="100dp"/>
+            <Button android:id="@+id/obtn3" android:layout_width="100dp" android:layout_height="100dp"/>
+            <Button android:id="@+id/obtn4" android:layout_width="100dp" android:layout_height="100dp"/>
+            <Button android:id="@+id/obtn5" android:layout_width="100dp" android:layout_height="100dp"/>
+            <Button android:id="@+id/obtn6" android:layout_width="100dp" android:layout_height="100dp"/>
+            <Button android:id="@+id/obtn7" android:layout_width="100dp" android:layout_height="100dp"/>
+            <Button android:id="@+id/obtn8" android:layout_width="100dp" android:layout_height="100dp"/>
+        </GridLayout>
+
+        <Button android:id="@+id/btnOnlineReset" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Reset Room" android:layout_marginTop="12dp"/>
+    </LinearLayout>
+</ScrollView>
